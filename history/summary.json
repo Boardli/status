@@ -4,55 +4,60 @@
     "url": "https://boardli.ai",
     "icon": "https://icons.duckduckgo.com/ip3/boardli.ai.ico",
     "slug": "website",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 254,
-    "timeDay": 409,
-    "timeWeek": 270,
-    "timeMonth": 234,
-    "timeYear": 254,
-    "dailyMinutesDown": {}
+    "time": 253,
+    "timeDay": 234,
+    "timeWeek": 243,
+    "timeMonth": 229,
+    "timeYear": 253,
+    "dailyMinutesDown": {
+      "2026-12-15": 1
+    }
   },
   {
     "name": "Application",
     "url": "https://app.boardli.ai",
     "icon": "https://icons.duckduckgo.com/ip3/app.boardli.ai.ico",
     "slug": "application",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 243,
-    "timeDay": 278,
-    "timeWeek": 241,
-    "timeMonth": 228,
-    "timeYear": 243,
-    "dailyMinutesDown": {}
+    "time": 241,
+    "timeDay": 163,
+    "timeWeek": 217,
+    "timeMonth": 221,
+    "timeYear": 241,
+    "dailyMinutesDown": {
+      "2026-12-15": 0
+    }
   },
   {
     "name": "API",
     "url": "https://api.boardli.ai/health",
     "icon": "https://icons.duckduckgo.com/ip3/api.boardli.ai.ico",
     "slug": "api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.98%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 805,
-    "timeDay": 879,
-    "timeWeek": 767,
-    "timeMonth": 784,
-    "timeYear": 805,
+    "time": 804,
+    "timeDay": 772,
+    "timeWeek": 754,
+    "timeMonth": 777,
+    "timeYear": 804,
     "dailyMinutesDown": {
-      "2026-08-21": 34
+      "2026-08-21": 34,
+      "2026-12-15": 0
     }
   }
 ]
