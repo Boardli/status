@@ -4,19 +4,19 @@
     "url": "https://boardli.ai",
     "icon": "https://icons.duckduckgo.com/ip3/boardli.ai.ico",
     "slug": "website",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.63%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 253,
-    "timeDay": 234,
-    "timeWeek": 243,
-    "timeMonth": 229,
-    "timeYear": 253,
+    "time": 252,
+    "timeDay": 214,
+    "timeWeek": 236,
+    "timeMonth": 227,
+    "timeYear": 252,
     "dailyMinutesDown": {
-      "2026-12-15": 1
+      "2026-12-15": 5
     }
   },
   {
@@ -24,19 +24,19 @@
     "url": "https://app.boardli.ai",
     "icon": "https://icons.duckduckgo.com/ip3/app.boardli.ai.ico",
     "slug": "application",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 241,
     "timeDay": 163,
-    "timeWeek": 217,
-    "timeMonth": 221,
+    "timeWeek": 211,
+    "timeMonth": 219,
     "timeYear": 241,
     "dailyMinutesDown": {
-      "2026-12-15": 0
+      "2026-12-15": 5
     }
   },
   {
@@ -44,20 +44,20 @@
     "url": "https://api.boardli.ai/health",
     "icon": "https://icons.duckduckgo.com/ip3/api.boardli.ai.ico",
     "slug": "api",
-    "status": "down",
+    "status": "up",
     "uptime": "99.98%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.66%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.98%",
     "time": 804,
-    "timeDay": 772,
-    "timeWeek": 754,
-    "timeMonth": 777,
+    "timeDay": 798,
+    "timeWeek": 765,
+    "timeMonth": 779,
     "timeYear": 804,
     "dailyMinutesDown": {
       "2026-08-21": 34,
-      "2026-12-15": 0
+      "2026-12-15": 5
     }
   }
 ]
