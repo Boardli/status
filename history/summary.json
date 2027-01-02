@@ -13,7 +13,7 @@
     "time": 255,
     "timeDay": 311,
     "timeWeek": 326,
-    "timeMonth": 256,
+    "timeMonth": 257,
     "timeYear": 255,
     "dailyMinutesDown": {
       "2026-12-15": 5
@@ -33,7 +33,7 @@
     "time": 242,
     "timeDay": 251,
     "timeWeek": 245,
-    "timeMonth": 231,
+    "timeMonth": 232,
     "timeYear": 242,
     "dailyMinutesDown": {
       "2026-12-15": 5
@@ -44,21 +44,22 @@
     "url": "https://api.boardli.ai/health",
     "icon": "https://icons.duckduckgo.com/ip3/api.boardli.ai.ico",
     "slug": "api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.98%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "99.95%",
     "uptimeMonth": "99.98%",
     "uptimeYear": "99.98%",
     "time": 804,
-    "timeDay": 757,
-    "timeWeek": 802,
+    "timeDay": 772,
+    "timeWeek": 800,
     "timeMonth": 791,
     "timeYear": 804,
     "dailyMinutesDown": {
       "2026-08-21": 34,
       "2026-12-15": 5,
-      "2026-12-29": 5
+      "2026-12-29": 5,
+      "2027-01-02": 0
     }
   }
 ]
